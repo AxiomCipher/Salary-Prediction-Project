@@ -6,8 +6,8 @@ import joblib
 st.set_page_config(page_title="Salary Estimator", page_icon="💼")
 
 # Load Model
-model = joblib.load('./models/model3.pkl')
-df = pd.read_csv('./data/cleaned_data.csv')
+model = joblib.load('../models/model3.pkl')
+df = pd.read_csv('../data/cleaned_data.csv')
 
 # Constants
 JOB_GROUPS = sorted([
